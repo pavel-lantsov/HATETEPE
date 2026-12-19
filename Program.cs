@@ -6,7 +6,7 @@ string port = Environment.GetEnvironmentVariable("PORT") ?? "8080";
 builder.WebHost.UseUrls("http://0.0.0.0:" + port);
 WebApplication app = builder.Build();
 
-app.MapGet("/lanstovp_icloud_com", checker);
+app.MapGet("/lantsovp_icloud_com", checker);
 app.Run(); 
 
 static string checker(string? x, string? y)
